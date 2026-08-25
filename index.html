@@ -194,23 +194,8 @@
       padding: 24px 0 8px;
     }
 
-    @media (max-width: 600px) {
-      .page {
-        width: min(100% - 20px, 900px);
-        margin: 20px auto;
-      }
 
-      .hero {
-        padding: 25px 20px;
-        border-radius: 20px;
-      }
-
-      .status-grid {
-        grid-template-columns: 1fr;
-      }
-
-      
-.topbar {
+    .topbar {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -226,6 +211,22 @@
   object-fit: contain;
   display: block;
 }
+
+    
+    @media (max-width: 600px) {
+      .page {
+        width: min(100% - 20px, 900px);
+        margin: 20px auto;
+      }
+
+      .hero {
+        padding: 25px 20px;
+        border-radius: 20px;
+      }
+
+      .status-grid {
+        grid-template-columns: 1fr;
+      }
 
       h1 {
         font-size: 32px;
